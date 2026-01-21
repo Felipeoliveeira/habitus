@@ -1,0 +1,25 @@
+.header-container {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 1rem;
+  background-color: #1e1e1e;
+  border-radius: 8px;
+  margin-bottom: 2rem;
+}
+
+.user-container {
+  display: flex;
+  align-items: center;
+}
+
+.user-name {
+  font-size: 1.2rem;
+  margin-right: 1rem;
+}
+
+.bible-verse {
+  font-size: 1rem;
+  font-style: italic;
+  text-align: right;
+}
