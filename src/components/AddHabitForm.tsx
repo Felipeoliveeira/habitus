@@ -1,5 +1,5 @@
 import React, { useState } from 'react';
-import '../styles/AddHabitForm.css';
+import styles from './AddHabitForm.module.css';
 
 interface AddHabitFormProps {
   onAdd: (name: string) => void;
@@ -16,15 +16,15 @@ const AddHabitForm: React.FC<AddHabitFormProps> = ({ onAdd }) => {
   };
 
   return (
-    <form className="add-habit-form" onSubmit={handleSubmit}>
+    <form className={styles.glassCard} onSubmit={handleSubmit}>
       <input
         type="text"
-        className="add-habit-input"
+        className={styles.styledInput}
         placeholder="Adicionar um novo hábito"
         value={name}
         onChange={(e) => setName(e.target.value)}
       />
-      <button className="add-habit-button" type="submit">Adicionar</button>
+      <button className={styles.styledButton} type="submit">Adicionar</button>
     </form>
   );
 };

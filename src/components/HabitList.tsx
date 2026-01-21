@@ -1,5 +1,6 @@
 import React from 'react';
 import Habit from './Habit';
+import styles from './HabitList.module.css';
 
 interface HabitListProps {
   habits: { id: number; name: string }[];
@@ -9,7 +10,7 @@ interface HabitListProps {
 
 const HabitList: React.FC<HabitListProps> = ({ habits, onDelete, onEdit }) => {
   return (
-    <div>
+    <div className={styles.habitListContainer}>
       {habits.map((habit) => (
         <Habit key={habit.id} habit={habit} onDelete={onDelete} onEdit={onEdit} />
       ))}

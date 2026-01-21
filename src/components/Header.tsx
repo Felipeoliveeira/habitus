@@ -1,11 +1,11 @@
 import React from 'react';
 import User from './User';
 import BibleVerse from './BibleVerse';
-import '../styles/Header.css';
+import styles from './Header.module.css';
 
 const Header: React.FC = () => {
   return (
-    <header className="header-container">
+    <header className={styles.headerContainer}>
       <User />
       <BibleVerse />
     </header>

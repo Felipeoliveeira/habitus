@@ -1,0 +1,8 @@
+.verseContainer {
+  font-family: 'Fira Code', monospace;
+  font-size: 0.9rem;
+  color: #a9a9a9;
+  text-align: center;
+  max-width: 600px;
+  margin: 0 auto;
+}

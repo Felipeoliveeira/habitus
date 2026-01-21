@@ -1,4 +1,5 @@
 import React, { useState, useEffect } from 'react';
+import styles from './BibleVerse.module.css';
 
 const BibleVerse: React.FC = () => {
   const [verse, setVerse] = useState('');
@@ -29,7 +30,7 @@ const BibleVerse: React.FC = () => {
   }, []);
 
   return (
-    <div className="bible-verse">
+    <div className={styles.verseContainer}>
       <p>{verse}</p>
     </div>
   );

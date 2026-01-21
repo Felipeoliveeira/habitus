@@ -1,0 +1,88 @@
+.habitCard {
+  background: rgba(255, 255, 255, 0.05);
+  backdrop-filter: blur(10px);
+  padding: 20px;
+  border-radius: 10px;
+  border: 1px solid rgba(0, 255, 255, 0.2);
+  box-shadow: 0 0 20px rgba(0, 255, 255, 0.1);
+  width: 250px;
+  display: flex;
+  flex-direction: column;
+  gap: 15px;
+}
+
+.habitHeader {
+  display: flex;
+  align-items: center;
+  gap: 15px;
+  font-size: 1.2rem;
+  font-family: 'Fira Code', monospace;
+}
+
+.progressBarContainer {
+  width: 100%;
+  height: 10px;
+  background-color: rgba(0, 0, 0, 0.3);
+  border-radius: 5px;
+  overflow: hidden;
+}
+
+.progressBar {
+  height: 100%;
+  background: linear-gradient(90deg, #00ffff, #007bff);
+  transition: width 0.5s ease-in-out;
+  border-radius: 5px;
+}
+
+.actionButtons {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+
+.iconButton {
+  background: none;
+  border: none;
+  color: #a9a9a9;
+  cursor: pointer;
+  font-size: 1.2rem;
+  transition: color 0.3s, transform 0.3s;
+}
+
+.iconButton:hover {
+  color: #00ffff;
+  transform: scale(1.2);
+}
+
+.editContainer {
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+  margin-top: 10px;
+}
+
+.editInput {
+  padding: 8px;
+  font-size: 14px;
+  border-radius: 4px;
+  border: 1px solid rgba(0, 255, 255, 0.3);
+  background-color: rgba(0, 0, 0, 0.2);
+  color: white;
+  font-family: 'Fira Code', monospace;
+}
+
+.editButton {
+  padding: 8px 15px;
+  font-size: 14px;
+  border-radius: 4px;
+  border: none;
+  background-color: #007bff;
+  color: white;
+  cursor: pointer;
+  transition: background-color 0.3s;
+  font-family: 'Fira Code', monospace;
+}
+
+.editButton:hover {
+  background-color: #0056b3;
+}
